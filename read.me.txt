@@ -1,0 +1,25 @@
+Na empresa em que trabalho atualmente, o setor de Vendas é responsável por gerar 4 relatórios com as metas do dia (Relatório Metas), sendo 2 a nível nacional e 2 referentes à filial do México, que devem ser disponibilizados em caminho específico na rede e posteriormente sendo compartilhado com a Controladoria. A atividade é feita pela secretária de Vendas.
+
+Os relatórios são gerados logo pela manhã, às 6h.
+
+Visando ganhar tempo para a colaboradora focar em outras atividades, criei um script em Python para automatizar a tarefa, que foi testado com sucesso e já está pronto para implantação em uma de nossas VMs, assim programaremos para que, de segunda a sexta-feira, às 6h da manhã, o processo seja realizado de maneira automática.
+
+
+
+# ESCLARECENDO POSSÍVEIS DÚVIDAS
+
+O processo realizado para gerar o documento que receberá o nome "BRASIL (DATA DE HOJE).pdf" manualmente consiste em logar no sistema da empresa, acessar:
+
+Vendas>
+	Metas>
+		Imprimir>
+			Gerar PDF>
+				Selecionar onde salvar>
+							Nomear arquivo
+									Salvar
+										Fechar box
+
+E repetimos para o 2° relatório, que leva o nome "BRASIL (DATA DE HOJE) - PREÇO NET.pdf".
+
+
+*OBS: Disse que são 4 relatórios e no código só existem 2 processos rodando, e o motivo é que o desenvolvimento da automatização dos relatórios do México está pendente de aprovação por parte da gerência.
